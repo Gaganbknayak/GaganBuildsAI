@@ -1,6 +1,6 @@
 # Hi, I'm Gagan B K 👋
 
-**Data Science · Machine Learning · FastAPI**
+**Deep Learning · Machine Learning · FastAPI**
 
 I build interactive, end-to-end machine-learning applications that turn data, models, and evaluation into tools people can explore.
 
