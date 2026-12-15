@@ -18,6 +18,12 @@ I build practical AI and machine-learning applications, from model experimentati
 
 ---
 
+## Skills & capabilities
+
+| Machine Learning | Deep Learning | Applied AI |
+|---|---|---|
+| Supervised and unsupervised learning, regression, classification, clustering, PCA, model evaluation, and interpretability. | Deep learning and neural networks. | Python applications and interactive tools with FastAPI, scikit-learn, Pandas, and NumPy. |
+
 ## Featured work
 
 | Supervised Learning Studio | Unsupervised Learning Studio |
@@ -30,10 +36,6 @@ I build practical AI and machine-learning applications, from model experimentati
 
 - [End-to-End Data Pipeline](https://github.com/Gaganbknayak/End-to-End-Data-Pipeline) — Data pipeline project built with Jupyter notebooks.
 - [Car Price Prediction](https://github.com/Gaganbknayak/car_price_prediction_Using_ML) — Machine-learning project for used-car price prediction.
-
-## Focus areas
-
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Neural Networks` · `Model Evaluation` · `Data Science`
 
 ---
 
