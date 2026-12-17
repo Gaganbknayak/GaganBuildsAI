@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101412">
   <meta name="description" content="Gagan B K — AI developer building machine-learning and neural-network projects that make model behavior easier to understand.">
+  <link rel="canonical" href="https://gaganbknayak.github.io/GaganBuildsAI/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gagan B K — AI Developer">
+  <meta property="og:description" content="Explore AI, machine-learning, deep-learning, and neural-network projects by Gagan B K.">
+  <meta property="og:url" content="https://gaganbknayak.github.io/GaganBuildsAI/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Gagan B K — AI Developer">
+  <meta name="twitter:description" content="Explore AI, machine-learning, deep-learning, and neural-network projects by Gagan B K.">
   <title>Gagan B K — AI Developer</title>
   <style>
     :root {
@@ -37,6 +46,19 @@
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     img { display: block; max-width: 100%; }
 
+    .skip-link {
+      position: absolute;
+      z-index: 10;
+      top: -60px;
+      left: 16px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #131811;
+      font-weight: 700;
+    }
+
+    .skip-link:focus { top: 12px; }
     .wrap { width: min(var(--max-width), calc(100% - 48px)); margin-inline: auto; }
 
     .topbar {
@@ -305,7 +327,8 @@
   </style>
 </head>
 <body>
-  <header class="wrap topbar">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header id="top" class="wrap topbar">
     <a class="brand" href="#top" aria-label="Gagan B K home">
       <span class="brand-mark" aria-hidden="true">GB</span>
       <span>Gagan Builds AI</span>
@@ -319,7 +342,7 @@
     </nav>
   </header>
 
-  <main id="top">
+  <main id="main-content">
     <div class="wrap hero">
       <div class="hero-copy">
         <div class="eyebrow">AI Developer · Bengaluru, India</div>
