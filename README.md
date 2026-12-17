@@ -1,27 +1,49 @@
+<div align="center">
+
 # Gagan Builds AI
 
-Personal portfolio for **Gagan B K**, an AI developer exploring machine learning, deep learning, and neural networks through interactive projects.
+### AI Developer · Machine Learning · Deep Learning · Neural Networks
 
-## What's here
+An interactive portfolio of practical AI/ML projects, built to make model behavior easier to explore.
 
-- [`index.html`](index.html) — responsive, accessible portfolio site with no framework or build step
-- Featured work — NeuroLab AI, Supervised Learning Studio, Unsupervised Learning Studio, and End-to-End Data Pipeline
-- Project links, real preview images, focus areas, and GitHub contact links
+📍 Bengaluru, India
 
-## Preview locally
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-From the repository root, run:
+</div>
+
+---
+
+## Featured work
+
+| NeuroLab AI | Supervised Learning Studio |
+|---|---|
+| [![NeuroLab dashboard](https://raw.githubusercontent.com/Gaganbknayak/NeuroLab_AI_Project/master/docs/images/neuron-dashboard.png)](https://github.com/Gaganbknayak/NeuroLab_AI_Project) | [![Supervised Learning dashboard](https://raw.githubusercontent.com/Gaganbknayak/SupervisedLearning_Studio_Lab/main/assets/dashboard-preview.png)](https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab) |
+| Interactive neuron, forward-pass, softmax, and nonlinear MLP playground. | Regression, classification, diagnostics, and interpretability lab. |
+| [Explore NeuroLab →](https://github.com/Gaganbknayak/NeuroLab_AI_Project) | [Explore the studio →](https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab) |
+
+### More projects
+
+- [Unsupervised Learning Studio](https://github.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab) — K-Means clustering, PCA, and cluster diagnostics.
+- [End-to-End Data Pipeline](https://github.com/Gaganbknayak/End-to-End-Data-Pipeline) — Notebook workflow for dimensions, full/incremental fact loads, and SQL enrichment.
+- [Car Price Prediction](https://github.com/Gaganbknayak/car_price_prediction_Using_ML) — Streamlit price-estimation demo using a bundled model.
+
+## Latest project updates
+
+- **Data Pipeline:** added a notebook guide and documented the processing stages.
+- **Car Price Prediction:** added local setup steps and model compatibility notes.
+
+## Run the portfolio locally
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+Open `http://localhost:8000`. The site is a single responsive `index.html` file with no build step.
 
 ## Publish with GitHub Pages
 
-In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and the `/ (root)` folder, then save. GitHub will display the published site URL in the Pages settings when deployment is ready.
-
-## Update the portfolio
-
-Edit project cards and descriptions in `index.html`. Point preview images to screenshots in their source repositories and add new projects as they are ready to share.
+Open **Settings → Pages**, choose **Deploy from a branch**, select `main` and the `/ (root)` folder, then save. GitHub will show the public URL in Pages settings when deployment is ready.
