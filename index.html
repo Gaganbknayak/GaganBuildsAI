@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101412">
+  <meta name="description" content="Gagan B K — AI developer building machine-learning and neural-network projects that make model behavior easier to understand.">
+  <title>Gagan B K — AI Developer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101412;
+      --surface: #171d19;
+      --surface-raised: #1d2520;
+      --text: #edf2e8;
+      --muted: #a2ada4;
+      --line: #2d3931;
+      --accent: #c4f36a;
+      --accent-dark: #23351c;
+      --max-width: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 82% 4%, rgba(196, 243, 106, .09), transparent 31rem),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    img { display: block; max-width: 100%; }
+
+    .wrap { width: min(var(--max-width), calc(100% - 48px)); margin-inline: auto; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 78px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-weight: 750;
+      letter-spacing: -.03em;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      aspect-ratio: 1;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #141a12;
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    .nav { display: flex; align-items: center; gap: 28px; }
+    .nav a { color: var(--muted); font-size: 14px; text-decoration: none; }
+    .nav a:hover { color: var(--text); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+      align-items: center;
+      gap: 64px;
+      padding-block: 104px 112px;
+    }
+
+    .eyebrow, .section-kicker {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 20px 0;
+      font-size: clamp(42px, 6.4vw, 76px);
+      line-height: 1.02;
+      letter-spacing: -.065em;
+    }
+
+    h1 span { color: var(--accent); }
+    .intro { max-width: 600px; color: var(--muted); font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 17px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: transparent;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease;
+    }
+
+    .button:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .button-primary { border-color: var(--accent); background: var(--accent); color: #131811; }
+    .button-primary:hover { background: #d3ff7b; }
+
+    .visual {
+      position: relative;
+      overflow: hidden;
+      min-height: 330px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background:
+        linear-gradient(rgba(196, 243, 106, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(196, 243, 106, .045) 1px, transparent 1px),
+        var(--surface);
+      background-size: 28px 28px;
+    }
+
+    .visual::after {
+      position: absolute;
+      width: 230px;
+      height: 230px;
+      border-radius: 50%;
+      background: rgba(196, 243, 106, .12);
+      content: "";
+      filter: blur(60px);
+    }
+
+    .visual svg { position: relative; z-index: 1; width: min(100%, 350px); }
+    .visual-label {
+      position: absolute;
+      z-index: 2;
+      right: 18px;
+      bottom: 17px;
+      color: var(--muted);
+      font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: .08em;
+    }
+
+    section { padding-block: 76px; border-top: 1px solid var(--line); }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+
+    h2 { margin: 8px 0 0; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; letter-spacing: -.045em; }
+    .section-note { max-width: 390px; margin: 0; color: var(--muted); font-size: 14px; }
+
+    .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .project {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--surface);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+    .project:hover { transform: translateY(-4px); border-color: #60734c; }
+    .project-image { display: block; overflow: hidden; aspect-ratio: 16 / 9; background: var(--surface-raised); }
+    .project-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+    .project:hover .project-image img { transform: scale(1.025); }
+    .project-body { padding: 22px; }
+    .project-top { display: flex; align-items: start; justify-content: space-between; gap: 14px; }
+    h3 { margin: 0; font-size: 20px; letter-spacing: -.025em; }
+    .project-body p { min-height: 52px; margin: 10px 0 17px; color: var(--muted); font-size: 14px; }
+    .project-link { color: var(--accent); font-size: 13px; font-weight: 750; text-decoration: none; }
+    .project-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
+    .tag {
+      padding: 4px 9px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: #c5cec5;
+      font-size: 11px;
+    }
+
+    .more-projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+    .more-card {
+      display: block;
+      padding: 17px 18px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: rgba(23, 29, 25, .6);
+      text-decoration: none;
+      transition: border-color .18s ease, background .18s ease;
+    }
+
+    .more-card:hover { border-color: #60734c; background: var(--surface); }
+    .more-card strong { display: block; font-size: 14px; }
+    .more-card span { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
+
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 58px; }
+    .about-copy { max-width: 650px; margin: 0; color: var(--muted); }
+    .focus-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .focus-list-spaced { margin-top: 22px; }
+    .focus-item { padding: 13px 15px; border: 1px solid var(--line); border-radius: 8px; color: #dbe3da; font-size: 13px; }
+    .focus-item::before { margin-right: 9px; color: var(--accent); content: "↗"; }
+
+    .pipeline-art {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse at center, rgba(196, 243, 106, .09), transparent 60%),
+        var(--surface-raised);
+    }
+
+    .pipeline-step {
+      display: grid;
+      width: 27%;
+      min-height: 88px;
+      place-content: center;
+      gap: 5px;
+      border: 1px solid #485442;
+      border-radius: 9px;
+      background: rgba(16, 20, 18, .8);
+      text-align: center;
+    }
+
+    .pipeline-step strong { color: var(--accent); font-size: 11px; letter-spacing: .08em; }
+    .pipeline-step span { color: var(--muted); font-size: 10px; }
+    .pipeline-arrow { color: var(--accent); font-size: 18px; }
+
+    .contact {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 30px;
+      border: 1px solid #46583a;
+      border-radius: 14px;
+      background: linear-gradient(110deg, var(--accent-dark), var(--surface));
+    }
+
+    .contact h2 { margin-top: 0; font-size: 27px; }
+    .contact p { margin: 7px 0 0; color: var(--muted); font-size: 14px; }
+    footer { display: flex; justify-content: space-between; gap: 18px; padding-block: 25px 32px; color: var(--muted); font-size: 12px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 38px; padding-block: 75px 78px; }
+      .visual { min-height: 260px; }
+      .about-grid { grid-template-columns: 1fr; gap: 23px; }
+      .more-projects { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .wrap { width: min(var(--max-width), calc(100% - 32px)); }
+      .topbar { min-height: 68px; }
+      .nav { gap: 15px; }
+      .nav a { font-size: 12px; }
+      .nav a:last-child { display: none; }
+      .hero { padding-block: 62px; }
+      .intro { font-size: 16px; }
+      section { padding-block: 58px; }
+      .section-heading { align-items: start; flex-direction: column; gap: 12px; }
+      .projects { grid-template-columns: 1fr; }
+      .project-body p { min-height: 0; }
+      .focus-list { grid-template-columns: 1fr; }
+      .pipeline-art { gap: 6px; padding: 16px; }
+      .contact { align-items: start; flex-direction: column; padding: 23px; }
+      footer { flex-direction: column; gap: 7px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="Gagan B K home">
+      <span class="brand-mark" aria-hidden="true">GB</span>
+      <span>Gagan Builds AI</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Connect</a>
+      <a href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">AI Developer · Bengaluru, India</div>
+        <h1>Building AI you can <span>see and understand.</span></h1>
+        <p class="intro">I create practical machine-learning and neural-network projects, with interactive tools that make model behavior easier to explore.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="button" href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="visual" role="img" aria-label="Abstract neural network illustration">
+        <svg viewBox="0 0 360 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g stroke="#82927f" stroke-opacity=".48" stroke-width="1.5">
+            <path d="M72 55L174 82M72 55L174 130M72 55L174 178M72 130L174 82M72 130L174 130M72 130L174 178M72 205L174 82M72 205L174 130M72 205L174 178"/>
+            <path d="M184 82L286 104M184 130L286 104M184 178L286 104M184 82L286 156M184 130L286 156M184 178L286 156"/>
+          </g>
+          <g fill="#172019" stroke="#C4F36A" stroke-width="2">
+            <circle cx="72" cy="55" r="13"/><circle cx="72" cy="130" r="13"/><circle cx="72" cy="205" r="13"/>
+            <circle cx="174" cy="82" r="15"/><circle cx="174" cy="130" r="15"/><circle cx="174" cy="178" r="15"/>
+            <circle cx="286" cy="104" r="16"/><circle cx="286" cy="156" r="16"/>
+          </g>
+          <g fill="#C4F36A">
+            <circle cx="72" cy="55" r="4"/><circle cx="72" cy="130" r="4"/><circle cx="72" cy="205" r="4"/>
+            <circle cx="174" cy="82" r="5"/><circle cx="174" cy="130" r="5"/><circle cx="174" cy="178" r="5"/>
+            <circle cx="286" cy="104" r="5"/><circle cx="286" cy="156" r="5"/>
+          </g>
+          <g fill="#A2ADA4" font-family="ui-monospace,monospace" font-size="10">
+            <text x="49" y="242">INPUT</text><text x="149" y="220">LAYERS</text><text x="265" y="190">OUTPUT</text>
+          </g>
+        </svg>
+        <span class="visual-label">LEARNING BY BUILDING / 01</span>
+      </div>
+    </div>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Selected work</div>
+            <h2>Projects built to explore.</h2>
+          </div>
+          <p class="section-note">Hands-on experiments in neural networks, supervised learning, and unsupervised learning.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <a class="project-image" href="https://github.com/Gaganbknayak/NeuroLab_AI_Project" target="_blank" rel="noreferrer" aria-label="Open NeuroLab AI on GitHub">
+              <img src="https://raw.githubusercontent.com/Gaganbknayak/NeuroLab_AI_Project/master/docs/images/neuron-dashboard.png" alt="NeuroLab AI interactive neural-network dashboard" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-top"><h3>NeuroLab AI</h3><span class="section-kicker">01 / Deep learning</span></div>
+              <p>An interactive playground for neurons, forward propagation, activation functions, softmax, and nonlinear MLP decision boundaries.</p>
+              <a class="project-link" href="https://github.com/Gaganbknayak/NeuroLab_AI_Project" target="_blank" rel="noreferrer">Explore project ↗</a>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">NumPy</span><span class="tag">Neural networks</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-image" href="https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab" target="_blank" rel="noreferrer" aria-label="Open Supervised Learning Studio on GitHub">
+              <img src="https://raw.githubusercontent.com/Gaganbknayak/SupervisedLearning_Studio_Lab/main/assets/dashboard-preview.png" alt="Supervised Learning Studio dashboard preview" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-top"><h3>Supervised Learning Studio</h3><span class="section-kicker">02 / Machine learning</span></div>
+              <p>Experiment with regression, classification, model diagnostics, interpretability, and what-if predictions in a browser-based lab.</p>
+              <a class="project-link" href="https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab" target="_blank" rel="noreferrer">Explore project ↗</a>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">scikit-learn</span><span class="tag">Chart.js</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-image" href="https://github.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab" target="_blank" rel="noreferrer" aria-label="Open Unsupervised Learning Studio on GitHub">
+              <img src="https://raw.githubusercontent.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab/master/docs/dashboard-preview.png" alt="Unsupervised Learning Studio dashboard preview" loading="lazy">
+            </a>
+            <div class="project-body">
+              <div class="project-top"><h3>Unsupervised Learning Studio</h3><span class="section-kicker">03 / Machine learning</span></div>
+              <p>Explore K-Means clustering, PCA, cluster diagnostics, and what-if prediction with interactive visualizations.</p>
+              <a class="project-link" href="https://github.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab" target="_blank" rel="noreferrer">Explore project ↗</a>
+              <div class="tags"><span class="tag">K-Means</span><span class="tag">PCA</span><span class="tag">scikit-learn</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <a class="project-image pipeline-art" href="https://github.com/Gaganbknayak/End-to-End-Data-Pipeline" target="_blank" rel="noreferrer" aria-label="Open End-to-End Data Pipeline on GitHub">
+              <span class="pipeline-step"><strong>DIMENSIONS</strong><span>Customer · Product</span></span>
+              <span class="pipeline-arrow" aria-hidden="true">→</span>
+              <span class="pipeline-step"><strong>FACTS</strong><span>Full · Incremental</span></span>
+              <span class="pipeline-arrow" aria-hidden="true">→</span>
+              <span class="pipeline-step"><strong>SQL</strong><span>Enriched view</span></span>
+            </a>
+            <div class="project-body">
+              <div class="project-top"><h3>End-to-End Data Pipeline</h3><span class="section-kicker">04 / Data engineering</span></div>
+              <p>A notebook-based workflow covering dimension processing, full and incremental fact loads, and an enriched SQL view.</p>
+              <a class="project-link" href="https://github.com/Gaganbknayak/End-to-End-Data-Pipeline" target="_blank" rel="noreferrer">Explore project ↗</a>
+              <div class="tags"><span class="tag">Jupyter</span><span class="tag">Data pipeline</span><span class="tag">SQL</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-projects">
+          <a class="more-card" href="https://github.com/Gaganbknayak/car_price_prediction_Using_ML" target="_blank" rel="noreferrer">
+            <strong>Car Price Prediction ↗</strong>
+            <span>Streamlit demo using a bundled model and vehicle data.</span>
+          </a>
+          <a class="more-card" href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">
+            <strong>See all repositories ↗</strong>
+            <span>Browse the complete GitHub portfolio.</span>
+          </a>
+          <div class="more-card">
+            <strong>More work in progress</strong>
+            <span>Additional projects will be added here.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="section-kicker">A little about me</div>
+          <h2>Curious about how models think.</h2>
+        </div>
+        <div>
+          <p class="about-copy">I’m Gagan, an AI developer based in Bengaluru. I’m interested in machine learning, deep learning, and neural networks—and in making their concepts tangible through experiments and interactive applications.</p>
+          <div class="focus-list focus-list-spaced">
+            <div class="focus-item">Machine learning</div>
+            <div class="focus-item">Deep learning</div>
+            <div class="focus-item">Neural networks</div>
+            <div class="focus-item">Model diagnostics</div>
+            <div class="focus-item">Interactive applications</div>
+            <div class="focus-item">Python data workflows</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact">
+        <div>
+          <h2>Let’s build something intelligent.</h2>
+          <p>Open to AI and machine-learning opportunities and conversations.</p>
+        </div>
+        <a class="button button-primary" href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">Connect on GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year">2026</span> Gagan B K · Built with curiosity.</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
