@@ -27,6 +27,12 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 | Interactive neuron, forward-pass, softmax, and nonlinear MLP playground. | Regression, classification, diagnostics, and interpretability lab. |
 | [Explore NeuroLab →](https://github.com/Gaganbknayak/NeuroLab_AI_Project) | [Explore the studio →](https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab) |
 
+| VisionSeq AI |
+|---|
+| [![VisionSeq AI CNN and forecasting dashboards](https://raw.githubusercontent.com/Gaganbknayak/VisionSeq-AI/main/images/visionseq-dashboard.png)](https://github.com/Gaganbknayak/VisionSeq-AI) |
+| Interactive CNN chest-radiograph classification and RNN, LSTM, and GRU forecasting dashboard. |
+| [Explore VisionSeq AI →](https://github.com/Gaganbknayak/VisionSeq-AI) |
+
 ### More projects
 
 - [Unsupervised Learning Studio](https://github.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab) — K-Means clustering, PCA, and cluster diagnostics.
@@ -35,6 +41,7 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 
 ## Latest project updates
 
+- **VisionSeq AI:** added dashboard screenshots for the CNN radiograph interface and RNN, LSTM, and GRU forecasting interface.
 - **Data Pipeline:** added a notebook guide and documented the processing stages.
 - **Car Price Prediction:** added local setup steps and model compatibility notes.
 
