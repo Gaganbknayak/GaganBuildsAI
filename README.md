@@ -8,6 +8,8 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 
 📍 Bengaluru, India
 
+[🌐 View the live portfolio](https://gaganbknayak.github.io/GaganBuildsAI/)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -44,6 +46,6 @@ python -m http.server 8000
 
 Open `http://localhost:8000`. The site is a single responsive `index.html` file with no build step.
 
-## Publish with GitHub Pages
+## Live portfolio
 
-Open **Settings → Pages**, choose **Deploy from a branch**, select `main` and the `/ (root)` folder, then save. GitHub will show the public URL in Pages settings when deployment is ready.
+Visit **[Gagan Builds AI](https://gaganbknayak.github.io/GaganBuildsAI/)**. The site is published with GitHub Pages from `index.html` on the `main` branch.
