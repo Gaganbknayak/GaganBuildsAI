@@ -49,3 +49,10 @@ Open `http://localhost:8000`. The site is a single responsive `index.html` file 
 ## Live portfolio
 
 Visit **[Gagan Builds AI](https://gaganbknayak.github.io/GaganBuildsAI/)**. The site is published with GitHub Pages from `index.html` on the `main` branch.
+
+## Site details
+
+- `index.html` contains the responsive portfolio, social-sharing metadata, and keyboard-accessible navigation.
+- `favicon.svg` provides the matching browser-tab icon.
+- `404.html` gives visitors a branded route back when a page is missing.
+- Push updates to `main` to publish changes through GitHub Pages.
