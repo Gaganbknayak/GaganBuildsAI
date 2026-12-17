@@ -74,12 +74,13 @@
 
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
-      align-items: center;
-      gap: 64px;
-      padding-block: 104px 112px;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      padding-block: 84px 86px;
+      text-align: center;
     }
 
+    .hero-copy { max-width: 860px; margin-inline: auto; }
     .eyebrow, .section-kicker {
       color: var(--accent);
       font-size: 12px;
@@ -90,15 +91,17 @@
 
     h1 {
       max-width: 720px;
-      margin: 20px 0;
+      margin: 20px auto;
       font-size: clamp(42px, 6.4vw, 76px);
       line-height: 1.02;
       letter-spacing: -.065em;
     }
 
     h1 span { color: var(--accent); }
-    .intro { max-width: 600px; color: var(--muted); font-size: 18px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .intro { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+    .stack { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
+    .stack span { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(23, 29, 25, .75); color: #d3ddd2; font-size: 12px; }
 
     .button {
       display: inline-flex;
@@ -212,6 +215,13 @@
     .more-card strong { display: block; font-size: 14px; }
     .more-card span { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
 
+    .updates-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .update-card { padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .update-card h3 { margin-top: 9px; font-size: 16px; }
+    .update-card p { margin: 8px 0 14px; color: var(--muted); font-size: 13px; }
+    .update-card a { color: var(--accent); font-size: 12px; font-weight: 750; text-decoration: none; }
+    .update-card a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
     .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 58px; }
     .about-copy { max-width: 650px; margin: 0; color: var(--muted); }
     .focus-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -264,10 +274,11 @@
     footer a:hover { color: var(--accent); }
 
     @media (max-width: 760px) {
-      .hero { grid-template-columns: 1fr; gap: 38px; padding-block: 75px 78px; }
+      .hero { gap: 30px; padding-block: 68px 74px; }
       .visual { min-height: 260px; }
       .about-grid { grid-template-columns: 1fr; gap: 23px; }
       .more-projects { grid-template-columns: 1fr; }
+      .updates-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 560px) {
@@ -275,8 +286,8 @@
       .topbar { min-height: 68px; }
       .nav { gap: 15px; }
       .nav a { font-size: 12px; }
-      .nav a:last-child { display: none; }
-      .hero { padding-block: 62px; }
+      .nav a:nth-child(4), .nav a:last-child { display: none; }
+      .hero { padding-block: 58px; }
       .intro { font-size: 16px; }
       section { padding-block: 58px; }
       .section-heading { align-items: start; flex-direction: column; gap: 12px; }
@@ -301,6 +312,7 @@
     </a>
     <nav class="nav" aria-label="Main navigation">
       <a href="#projects">Projects</a>
+      <a href="#updates">Updates</a>
       <a href="#about">About</a>
       <a href="#contact">Connect</a>
       <a href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">GitHub ↗</a>
@@ -309,13 +321,16 @@
 
   <main id="top">
     <div class="wrap hero">
-      <div>
+      <div class="hero-copy">
         <div class="eyebrow">AI Developer · Bengaluru, India</div>
         <h1>Building AI you can <span>see and understand.</span></h1>
         <p class="intro">I create practical machine-learning and neural-network projects, with interactive tools that make model behavior easier to explore.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
           <a class="button" href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="stack" aria-label="Technology and skill areas">
+          <span>Python</span><span>FastAPI</span><span>NumPy</span><span>scikit-learn</span><span>Machine Learning</span><span>Deep Learning</span><span>Neural Networks</span>
         </div>
       </div>
       <div class="visual" role="img" aria-label="Abstract neural network illustration">
@@ -419,6 +434,32 @@
             <strong>More work in progress</strong>
             <span>Additional projects will be added here.</span>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="updates">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Latest updates</div>
+            <h2>Recent project notes.</h2>
+          </div>
+          <p class="section-note">A quick look at the latest documentation improvements across my repositories.</p>
+        </div>
+        <div class="updates-grid">
+          <article class="update-card">
+            <div class="section-kicker">Data engineering</div>
+            <h3>End-to-End Data Pipeline</h3>
+            <p>Added a notebook guide covering setup, dimension processing, full and incremental fact loads, and the enriched SQL view.</p>
+            <a href="https://github.com/Gaganbknayak/End-to-End-Data-Pipeline#readme" target="_blank" rel="noreferrer">Read project notes ↗</a>
+          </article>
+          <article class="update-card">
+            <div class="section-kicker">Applied machine learning</div>
+            <h3>Car Price Prediction</h3>
+            <p>Added local run instructions, a project-file overview, and a note about compatibility for the bundled serialized model.</p>
+            <a href="https://github.com/Gaganbknayak/car_price_prediction_Using_ML#readme" target="_blank" rel="noreferrer">Read project notes ↗</a>
+          </article>
         </div>
       </div>
     </section>
