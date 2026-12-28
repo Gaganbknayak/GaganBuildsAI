@@ -21,6 +21,14 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 
 ## Featured work
 
+### GenAIStudio
+
+[![GenAIStudio dashboard](https://raw.githubusercontent.com/Gaganbknayak/GenAIStudio/main/docs/images/dashboard.png)](https://github.com/Gaganbknayak/GenAIStudio)
+
+Interactive educational studio for generative, discriminative, autoregressive, and synthetic image models.
+
+[Explore GenAIStudio →](https://github.com/Gaganbknayak/GenAIStudio)
+
 | NeuroLab AI | Supervised Learning Studio |
 |---|---|
 | [![NeuroLab dashboard](https://raw.githubusercontent.com/Gaganbknayak/NeuroLab_AI_Project/master/docs/images/neuron-dashboard.png)](https://github.com/Gaganbknayak/NeuroLab_AI_Project) | [![Supervised Learning dashboard](https://raw.githubusercontent.com/Gaganbknayak/SupervisedLearning_Studio_Lab/main/assets/dashboard-preview.png)](https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab) |
@@ -41,6 +49,7 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 
 ## Latest project updates
 
+- **GenAIStudio:** added an interactive educational studio for generative, discriminative, autoregressive, and synthetic image models, with its dashboard preview and repository metadata in the portfolio.
 - **VisionSeq AI:** added dashboard screenshots for the CNN radiograph interface and RNN, LSTM, and GRU forecasting interface.
 - **Data Pipeline:** added a notebook guide and documented the processing stages.
 - **Car Price Prediction:** added local setup steps and model compatibility notes.
@@ -51,7 +60,15 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 python -m http.server 8000
 ```
 
-Open `http://localhost:8000`. The site is a single responsive `index.html` file with no build step.
+Open `http://localhost:8000`. The responsive portfolio loads its curated project cards from `projects.json` using `portfolio.js`.
+
+To refresh project descriptions, topics, default branches, and verified dashboard preview images from the public GitHub repositories:
+
+```bash
+python scripts/sync_projects.py
+```
+
+Set `GITHUB_TOKEN` or `GH_TOKEN` to raise the GitHub API rate limit. The scheduled GitHub Actions workflow also refreshes this data daily; run it manually with the **Sync portfolio projects** workflow when needed.
 
 ## Live portfolio
 
@@ -60,6 +77,9 @@ Visit **[Gagan Builds AI](https://gaganbknayak.github.io/GaganBuildsAI/)**. The 
 ## Site details
 
 - `index.html` contains the responsive portfolio, social-sharing metadata, and keyboard-accessible navigation.
+- `portfolio.js` safely renders the project list from `projects.json`.
+- `projects.json` stores the curated portfolio entries and synced GitHub repository metadata.
+- `scripts/sync_projects.py` refreshes repository details and chooses dashboard images only when they exist in a repository.
 - `favicon.svg` provides the matching browser-tab icon.
 - `404.html` gives visitors a branded route back when a page is missing.
 - Push updates to `main` to publish changes through GitHub Pages.
