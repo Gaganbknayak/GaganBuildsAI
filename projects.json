@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "name": "GenAIStudio",
+      "fullName": "Gaganbknayak/GenAIStudio",
+      "url": "https://github.com/Gaganbknayak/GenAIStudio",
+      "homepage": "",
+      "description": "Interactive educational studio for generative, discriminative, autoregressive, and synthetic image models",
+      "category": "Generative AI",
+      "topics": [
+        "education",
+        "fastapi",
+        "generative-ai",
+        "machine-learning",
+        "python",
+        "scikit-learn"
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "NumPy",
+        "scikit-learn",
+        "Matplotlib",
+        "JavaScript"
+      ],
+      "featured": true,
+      "order": 1,
+      "defaultBranch": "main",
+      "imagePath": "docs/images/dashboard.png",
+      "imageUrl": "https://raw.githubusercontent.com/Gaganbknayak/GenAIStudio/main/docs/images/dashboard.png",
+      "previewAlt": "GenAIStudio interactive generative and discriminative model dashboard",
+      "visual": ""
+    },
+    {
+      "name": "VisionSeq AI",
+      "fullName": "Gaganbknayak/VisionSeq-AI",
+      "url": "https://github.com/Gaganbknayak/VisionSeq-AI",
+      "homepage": "",
+      "description": "Interactive CNN and RNN/LSTM/GRU demo with FastAPI, PyTorch, synthetic radiographs, and market forecasting",
+      "category": "AI systems",
+      "topics": [
+        "cnn",
+        "deep-learning",
+        "fastapi",
+        "gru",
+        "lstm",
+        "machine-learning",
+        "python",
+        "pytorch",
+        "rnn"
+      ],
+      "technologies": [
+        "PyTorch",
+        "FastAPI",
+        "CNN",
+        "RNN",
+        "LSTM",
+        "GRU"
+      ],
+      "featured": true,
+      "order": 2,
+      "defaultBranch": "main",
+      "imagePath": "images/visionseq-dashboard.png",
+      "imageUrl": "https://raw.githubusercontent.com/Gaganbknayak/VisionSeq-AI/main/images/visionseq-dashboard.png",
+      "previewAlt": "VisionSeq AI CNN and recurrent forecasting dashboard",
+      "visual": ""
+    },
+    {
+      "name": "NeuroLab AI",
+      "fullName": "Gaganbknayak/NeuroLab_AI_Project",
+      "url": "https://github.com/Gaganbknayak/NeuroLab_AI_Project",
+      "homepage": "",
+      "description": "Interactive neural-network learning playground for neurons, forward propagation, softmax, and nonlinear MLPs",
+      "category": "Deep learning",
+      "topics": [
+        "artificial-intelligence",
+        "deep-learning",
+        "fastapi",
+        "machine-learning",
+        "neural-networks",
+        "numpy"
+      ],
+      "technologies": [
+        "FastAPI",
+        "NumPy",
+        "Neural networks"
+      ],
+      "featured": true,
+      "order": 3,
+      "defaultBranch": "master",
+      "imagePath": "docs/images/neuron-dashboard.png",
+      "imageUrl": "https://raw.githubusercontent.com/Gaganbknayak/NeuroLab_AI_Project/master/docs/images/neuron-dashboard.png",
+      "previewAlt": "NeuroLab AI interactive neural-network dashboard",
+      "visual": ""
+    },
+    {
+      "name": "Supervised Learning Studio",
+      "fullName": "Gaganbknayak/SupervisedLearning_Studio_Lab",
+      "url": "https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab",
+      "homepage": "",
+      "description": "Interactive supervised-learning studio for regression, classification, model diagnostics, and what-if analysis",
+      "category": "Machine learning",
+      "topics": [
+        "chartjs",
+        "classification",
+        "data-science",
+        "fastapi",
+        "machine-learning",
+        "python",
+        "regression",
+        "scikit-learn",
+        "supervised-learning"
+      ],
+      "technologies": [
+        "FastAPI",
+        "scikit-learn",
+        "Chart.js"
+      ],
+      "featured": true,
+      "order": 4,
+      "defaultBranch": "main",
+      "imagePath": "assets/dashboard-preview.png",
+      "imageUrl": "https://raw.githubusercontent.com/Gaganbknayak/SupervisedLearning_Studio_Lab/main/assets/dashboard-preview.png",
+      "previewAlt": "Supervised Learning Studio dashboard preview",
+      "visual": ""
+    },
+    {
+      "name": "Unsupervised Learning Studio",
+      "fullName": "Gaganbknayak/UnsupervisedLearning_Studio_Lab",
+      "url": "https://github.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab",
+      "homepage": "",
+      "description": "Interactive FastAPI studio for K-Means clustering, PCA, diagnostics, and what-if prediction",
+      "category": "Machine learning",
+      "topics": [
+        "fastapi",
+        "kmeans",
+        "machine-learning",
+        "pca",
+        "scikit-learn",
+        "unsupervised-learning"
+      ],
+      "technologies": [
+        "K-Means",
+        "PCA",
+        "scikit-learn"
+      ],
+      "featured": true,
+      "order": 5,
+      "defaultBranch": "master",
+      "imagePath": "docs/dashboard-preview.png",
+      "imageUrl": "https://raw.githubusercontent.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab/master/docs/dashboard-preview.png",
+      "previewAlt": "Unsupervised Learning Studio dashboard preview",
+      "visual": ""
+    },
+    {
+      "name": "End-to-End Data Pipeline",
+      "fullName": "Gaganbknayak/End-to-End-Data-Pipeline",
+      "url": "https://github.com/Gaganbknayak/End-to-End-Data-Pipeline",
+      "homepage": "",
+      "description": "End-to-end data pipeline project demonstrating extraction, transformation, storage, and analysis workflows",
+      "category": "Data engineering",
+      "topics": [
+        "data-analysis",
+        "data-engineering",
+        "data-pipeline",
+        "etl",
+        "jupyter-notebook",
+        "python"
+      ],
+      "technologies": [
+        "Jupyter",
+        "Data pipeline",
+        "SQL"
+      ],
+      "featured": true,
+      "order": 6,
+      "defaultBranch": "main",
+      "imagePath": "",
+      "imageUrl": "",
+      "previewAlt": "",
+      "visual": "pipeline"
+    },
+    {
+      "name": "Car Price Prediction",
+      "fullName": "Gaganbknayak/car_price_prediction_Using_ML",
+      "url": "https://github.com/Gaganbknayak/car_price_prediction_Using_ML",
+      "homepage": "",
+      "description": "Machine-learning project predicting used-car prices with exploratory analysis and regression models",
+      "category": "Applied machine learning",
+      "topics": [
+        "car-price-prediction",
+        "data-analysis",
+        "machine-learning",
+        "python",
+        "regression",
+        "scikit-learn"
+      ],
+      "technologies": [
+        "Python",
+        "scikit-learn",
+        "Streamlit"
+      ],
+      "featured": false,
+      "order": 1,
+      "defaultBranch": "main",
+      "imagePath": "",
+      "imageUrl": "",
+      "previewAlt": "",
+      "visual": ""
+    }
+  ]
+}
