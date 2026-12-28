@@ -21,6 +21,10 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 
 ## Featured work
 
+### GenAIStudio
+
+[GenAIStudio](https://github.com/Gaganbknayak/GenAIStudio) is an interactive educational studio for generative, discriminative, autoregressive, and synthetic image models.
+
 | NeuroLab AI | Supervised Learning Studio |
 |---|---|
 | [![NeuroLab dashboard](https://raw.githubusercontent.com/Gaganbknayak/NeuroLab_AI_Project/master/docs/images/neuron-dashboard.png)](https://github.com/Gaganbknayak/NeuroLab_AI_Project) | [![Supervised Learning dashboard](https://raw.githubusercontent.com/Gaganbknayak/SupervisedLearning_Studio_Lab/main/assets/dashboard-preview.png)](https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab) |

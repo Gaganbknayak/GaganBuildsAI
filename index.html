@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101412">
-  <meta name="description" content="Gagan B K — AI developer building machine-learning and neural-network projects that make model behavior easier to understand.">
+  <meta name="description" content="Explore Gagan B K's interactive AI projects, from generative and synthetic image models to machine learning and neural networks.">
   <link rel="canonical" href="https://gaganbknayak.github.io/GaganBuildsAI/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gagan B K — AI Developer">
-  <meta property="og:description" content="Explore AI, machine-learning, deep-learning, and neural-network projects by Gagan B K.">
+  <meta property="og:description" content="Explore interactive AI projects by Gagan B K, including generative models, synthetic images, and neural networks.">
   <meta property="og:url" content="https://gaganbknayak.github.io/GaganBuildsAI/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Gagan B K — AI Developer">
-  <meta name="twitter:description" content="Explore AI, machine-learning, deep-learning, and neural-network projects by Gagan B K.">
+  <meta name="twitter:description" content="Explore interactive AI projects by Gagan B K, including generative models, synthetic images, and neural networks.">
   <title>Gagan B K — AI Developer</title>
   <style>
     :root {
@@ -207,6 +207,26 @@
     .project-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
     .project:hover .project-image img { transform: scale(1.025); }
     .project-body { padding: 22px; }
+    .project-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 1fr; }
+    .project-featured .project-image { height: 100%; min-height: 290px; aspect-ratio: auto; }
+    .project-featured .project-body { display: flex; flex-direction: column; justify-content: center; padding: clamp(24px, 5vw, 48px); }
+    .project-featured .project-body p { min-height: 0; }
+    .genai-art {
+      position: relative;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background: radial-gradient(ellipse at 30% 30%, rgba(196, 243, 106, .12), transparent 44%), linear-gradient(145deg, #202c24, #151b18 70%);
+    }
+
+    .genai-visual { display: grid; width: min(100%, 500px); grid-template-columns: .9fr 1.1fr; gap: 12px; align-items: center; }
+    .genai-panel { padding: 15px; border: 1px solid #39483c; border-radius: 12px; background: rgba(20, 26, 22, .9); }
+    .genai-panel-label { display: block; margin-bottom: 15px; color: var(--accent); font: 10px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .14em; }
+    .genai-choice { display: block; margin-top: 8px; padding: 9px 10px; border: 1px solid #344036; border-radius: 7px; color: #cbd6c9; font-size: 11px; }
+    .genai-choice-active { border-color: #506744; background: #27352a; color: #edf2e8; }
+    .genai-image { display: grid; aspect-ratio: 1; place-items: center; overflow: hidden; border: 1px solid #46583a; border-radius: 12px; background: radial-gradient(circle at 68% 28%, #e6da9a 0 7%, transparent 7.5%), radial-gradient(ellipse at 48% 54%, #9fbd70 0 18%, transparent 18.5%), linear-gradient(145deg, #476a54, #25382c 55%, #1a2520); }
+    .genai-image::before { width: 65%; height: 65%; border: 1px solid rgba(237, 242, 232, .25); border-radius: 42% 58% 48% 52%; background: linear-gradient(135deg, rgba(196, 243, 106, .12), rgba(16, 20, 18, .24)); content: ""; transform: rotate(-18deg); }
+    .genai-art-label { position: absolute; right: 16px; bottom: 13px; color: #b7c4b8; font: 10px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; }
     .project-top { display: flex; align-items: start; justify-content: space-between; gap: 14px; }
     h3 { margin: 0; font-size: 20px; letter-spacing: -.025em; }
     .project-body p { min-height: 52px; margin: 10px 0 17px; color: var(--muted); font-size: 14px; }
@@ -301,6 +321,8 @@
       .about-grid { grid-template-columns: 1fr; gap: 23px; }
       .more-projects { grid-template-columns: 1fr; }
       .updates-grid { grid-template-columns: 1fr; }
+      .project-featured { grid-template-columns: 1fr; }
+      .project-featured .project-image { min-height: 0; aspect-ratio: 16 / 9; }
     }
 
     @media (max-width: 560px) {
@@ -347,13 +369,13 @@
       <div class="hero-copy">
         <div class="eyebrow">AI Developer · Bengaluru, India</div>
         <h1>Building AI you can <span>see and understand.</span></h1>
-        <p class="intro">I create practical machine-learning and neural-network projects, with interactive tools that make model behavior easier to explore.</p>
+        <p class="intro">I build interactive AI studios that make model behavior easier to explore—from generative and synthetic image models to machine learning and neural networks.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
           <a class="button" href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
         </div>
         <div class="stack" aria-label="Technology and skill areas">
-          <span>Python</span><span>FastAPI</span><span>NumPy</span><span>scikit-learn</span><span>Machine Learning</span><span>Deep Learning</span><span>Neural Networks</span>
+          <span>Python</span><span>FastAPI</span><span>NumPy</span><span>scikit-learn</span><span>Generative AI</span><span>Machine Learning</span><span>Deep Learning</span><span>Neural Networks</span>
         </div>
       </div>
       <div class="visual" role="img" aria-label="Abstract neural network illustration">
@@ -387,16 +409,32 @@
             <div class="section-kicker">Selected work</div>
             <h2>Projects built to explore.</h2>
           </div>
-          <p class="section-note">Hands-on experiments in neural networks, supervised learning, and unsupervised learning.</p>
+          <p class="section-note">Interactive experiments across generative AI, neural networks, and supervised and unsupervised learning.</p>
         </div>
 
         <div class="projects">
+          <article class="project project-featured">
+            <a class="project-image genai-art" href="https://github.com/Gaganbknayak/GenAIStudio" target="_blank" rel="noreferrer" aria-label="Open GenAIStudio on GitHub">
+              <span class="genai-visual" aria-hidden="true">
+                <span class="genai-panel"><span class="genai-panel-label">MODEL STUDIO</span><span class="genai-choice genai-choice-active">Generative</span><span class="genai-choice">Discriminative</span><span class="genai-choice">Autoregressive</span></span>
+                <span class="genai-image"></span>
+              </span>
+              <span class="genai-art-label">LEARN THE MODEL / GENERATE THE IMAGE</span>
+            </a>
+            <div class="project-body">
+              <div class="project-top"><h3>GenAIStudio</h3><span class="section-kicker">01 / Generative AI</span></div>
+              <p>An interactive educational studio for exploring generative, discriminative, and autoregressive model families, including synthetic image models.</p>
+              <a class="project-link" href="https://github.com/Gaganbknayak/GenAIStudio" target="_blank" rel="noreferrer">Explore GenAIStudio ↗</a>
+              <div class="tags"><span class="tag">Generative AI</span><span class="tag">Discriminative models</span><span class="tag">Autoregressive models</span><span class="tag">Synthetic images</span></div>
+            </div>
+          </article>
+
           <article class="project">
             <a class="project-image" href="https://github.com/Gaganbknayak/VisionSeq-AI" target="_blank" rel="noreferrer" aria-label="Open VisionSeq AI on GitHub">
               <img src="https://raw.githubusercontent.com/Gaganbknayak/VisionSeq-AI/main/images/visionseq-dashboard.png" alt="VisionSeq AI CNN and recurrent forecasting dashboard" loading="lazy">
             </a>
             <div class="project-body">
-              <div class="project-top"><h3>VisionSeq AI</h3><span class="section-kicker">01 / AI systems</span></div>
+              <div class="project-top"><h3>VisionSeq AI</h3><span class="section-kicker">02 / AI systems</span></div>
               <p>An interactive FastAPI lab for synthetic chest-radiograph CNN classification and RNN, LSTM, and GRU financial forecasting.</p>
               <a class="project-link" href="https://github.com/Gaganbknayak/VisionSeq-AI" target="_blank" rel="noreferrer">Explore project ↗</a>
               <div class="tags"><span class="tag">PyTorch</span><span class="tag">FastAPI</span><span class="tag">CNN</span><span class="tag">RNN</span><span class="tag">LSTM</span><span class="tag">GRU</span></div>
@@ -408,7 +446,7 @@
               <img src="https://raw.githubusercontent.com/Gaganbknayak/NeuroLab_AI_Project/master/docs/images/neuron-dashboard.png" alt="NeuroLab AI interactive neural-network dashboard" loading="lazy">
             </a>
             <div class="project-body">
-              <div class="project-top"><h3>NeuroLab AI</h3><span class="section-kicker">02 / Deep learning</span></div>
+              <div class="project-top"><h3>NeuroLab AI</h3><span class="section-kicker">03 / Deep learning</span></div>
               <p>An interactive playground for neurons, forward propagation, activation functions, softmax, and nonlinear MLP decision boundaries.</p>
               <a class="project-link" href="https://github.com/Gaganbknayak/NeuroLab_AI_Project" target="_blank" rel="noreferrer">Explore project ↗</a>
               <div class="tags"><span class="tag">FastAPI</span><span class="tag">NumPy</span><span class="tag">Neural networks</span></div>
@@ -420,7 +458,7 @@
               <img src="https://raw.githubusercontent.com/Gaganbknayak/SupervisedLearning_Studio_Lab/main/assets/dashboard-preview.png" alt="Supervised Learning Studio dashboard preview" loading="lazy">
             </a>
             <div class="project-body">
-              <div class="project-top"><h3>Supervised Learning Studio</h3><span class="section-kicker">03 / Machine learning</span></div>
+              <div class="project-top"><h3>Supervised Learning Studio</h3><span class="section-kicker">04 / Machine learning</span></div>
               <p>Experiment with regression, classification, model diagnostics, interpretability, and what-if predictions in a browser-based lab.</p>
               <a class="project-link" href="https://github.com/Gaganbknayak/SupervisedLearning_Studio_Lab" target="_blank" rel="noreferrer">Explore project ↗</a>
               <div class="tags"><span class="tag">FastAPI</span><span class="tag">scikit-learn</span><span class="tag">Chart.js</span></div>
@@ -432,7 +470,7 @@
               <img src="https://raw.githubusercontent.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab/master/docs/dashboard-preview.png" alt="Unsupervised Learning Studio dashboard preview" loading="lazy">
             </a>
             <div class="project-body">
-              <div class="project-top"><h3>Unsupervised Learning Studio</h3><span class="section-kicker">04 / Machine learning</span></div>
+              <div class="project-top"><h3>Unsupervised Learning Studio</h3><span class="section-kicker">05 / Machine learning</span></div>
               <p>Explore K-Means clustering, PCA, cluster diagnostics, and what-if prediction with interactive visualizations.</p>
               <a class="project-link" href="https://github.com/Gaganbknayak/UnsupervisedLearning_Studio_Lab" target="_blank" rel="noreferrer">Explore project ↗</a>
               <div class="tags"><span class="tag">K-Means</span><span class="tag">PCA</span><span class="tag">scikit-learn</span></div>
@@ -448,7 +486,7 @@
               <span class="pipeline-step"><strong>SQL</strong><span>Enriched view</span></span>
             </a>
             <div class="project-body">
-              <div class="project-top"><h3>End-to-End Data Pipeline</h3><span class="section-kicker">05 / Data engineering</span></div>
+              <div class="project-top"><h3>End-to-End Data Pipeline</h3><span class="section-kicker">06 / Data engineering</span></div>
               <p>A notebook-based workflow covering dimension processing, full and incremental fact loads, and an enriched SQL view.</p>
               <a class="project-link" href="https://github.com/Gaganbknayak/End-to-End-Data-Pipeline" target="_blank" rel="noreferrer">Explore project ↗</a>
               <div class="tags"><span class="tag">Jupyter</span><span class="tag">Data pipeline</span><span class="tag">SQL</span></div>
@@ -508,11 +546,12 @@
           <h2>Curious about how models think.</h2>
         </div>
         <div>
-          <p class="about-copy">I’m Gagan, an AI developer based in Bengaluru. I’m interested in machine learning, deep learning, and neural networks—and in making their concepts tangible through experiments and interactive applications.</p>
+          <p class="about-copy">I’m Gagan, an AI developer based in Bengaluru. I’m interested in machine learning, deep learning, and generative AI—and in making model concepts tangible through interactive applications and experiments.</p>
           <div class="focus-list focus-list-spaced">
             <div class="focus-item">Machine learning</div>
             <div class="focus-item">Deep learning</div>
             <div class="focus-item">Neural networks</div>
+            <div class="focus-item">Generative AI</div>
             <div class="focus-item">Model diagnostics</div>
             <div class="focus-item">Interactive applications</div>
             <div class="focus-item">Python data workflows</div>
