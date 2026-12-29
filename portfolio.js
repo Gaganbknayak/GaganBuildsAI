@@ -31,33 +31,6 @@ function previewUrl(project) {
   return "";
 }
 
-function makePipelinePreview() {
-  const art = document.createElement("span");
-  art.className = "pipeline-art";
-  art.setAttribute("aria-hidden", "true");
-  [
-    ["DIMENSIONS", "Customer · Product"],
-    ["FACTS", "Full · Incremental"],
-    ["SQL", "Enriched view"],
-  ].forEach(([title, detail], index) => {
-    if (index) {
-      const arrow = document.createElement("span");
-      arrow.className = "pipeline-arrow";
-      arrow.textContent = "→";
-      art.append(arrow);
-    }
-    const step = document.createElement("span");
-    step.className = "pipeline-step";
-    const heading = document.createElement("strong");
-    heading.textContent = title;
-    const caption = document.createElement("span");
-    caption.textContent = detail;
-    step.append(heading, caption);
-    art.append(step);
-  });
-  return art;
-}
-
 function makePlaceholder() {
   const placeholder = document.createElement("span");
   placeholder.className = "project-placeholder";
@@ -88,8 +61,6 @@ function makeProjectCard(project) {
     image.loading = "lazy";
     image.addEventListener("error", () => preview.replaceChildren(makePlaceholder()), { once: true });
     preview.append(image);
-  } else if (project.visual === "pipeline") {
-    preview.append(makePipelinePreview());
   } else {
     preview.append(makePlaceholder());
   }
@@ -119,9 +90,9 @@ function makeProjectCard(project) {
   projectLink.textContent = "Explore project ↗";
   body.append(top, description, projectLink);
 
-  const labels = [...new Set([...(project.technologies || []), ...(project.topics || [])])]
+  const labels = [...new Set(project.technologies || [])]
     .filter((label) => typeof label === "string" && label.trim())
-    .slice(0, 8);
+    .slice(0, 4);
   if (labels.length) {
     const tags = document.createElement("div");
     tags.className = "tags";

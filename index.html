@@ -26,7 +26,6 @@
       --muted: #a2ada4;
       --line: #2d3931;
       --accent: #c4f36a;
-      --accent-dark: #23351c;
       --max-width: 1120px;
     }
 
@@ -96,9 +95,6 @@
     .nav a:hover { color: var(--text); }
 
     .hero {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 36px;
       padding-block: 84px 86px;
       text-align: center;
     }
@@ -123,8 +119,6 @@
     h1 span { color: var(--accent); }
     .intro { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: 18px; }
     .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
-    .stack { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
-    .stack span { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(23, 29, 25, .75); color: #d3ddd2; font-size: 12px; }
 
     .button {
       display: inline-flex;
@@ -146,42 +140,6 @@
     .button-primary { border-color: var(--accent); background: var(--accent); color: #131811; }
     .button-primary:hover { background: #d3ff7b; }
     .button[hidden] { display: none; }
-
-    .visual {
-      position: relative;
-      overflow: hidden;
-      min-height: 330px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background:
-        linear-gradient(rgba(196, 243, 106, .045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(196, 243, 106, .045) 1px, transparent 1px),
-        var(--surface);
-      background-size: 28px 28px;
-    }
-
-    .visual::after {
-      position: absolute;
-      width: 230px;
-      height: 230px;
-      border-radius: 50%;
-      background: rgba(196, 243, 106, .12);
-      content: "";
-      filter: blur(60px);
-    }
-
-    .visual svg { position: relative; z-index: 1; width: min(100%, 350px); }
-    .visual-label {
-      position: absolute;
-      z-index: 2;
-      right: 18px;
-      bottom: 17px;
-      color: var(--muted);
-      font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
-      letter-spacing: .08em;
-    }
 
     section { padding-block: 76px; border-top: 1px solid var(--line); }
     .section-heading {
@@ -244,63 +202,12 @@
     .more-card span { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
 
 
-    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 58px; }
-    .about-copy { max-width: 650px; margin: 0; color: var(--muted); }
-    .focus-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .focus-list-spaced { margin-top: 22px; }
-    .focus-item { padding: 13px 15px; border: 1px solid var(--line); border-radius: 8px; color: #dbe3da; font-size: 13px; }
-    .focus-item::before { margin-right: 9px; color: var(--accent); content: "↗"; }
-
-    .pipeline-art {
-      display: flex;
-      width: 100%;
-      height: 100%;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      padding: 24px;
-      background:
-        radial-gradient(ellipse at center, rgba(196, 243, 106, .09), transparent 60%),
-        var(--surface-raised);
-    }
-
-    .pipeline-step {
-      display: grid;
-      width: 27%;
-      min-height: 88px;
-      place-content: center;
-      gap: 5px;
-      border: 1px solid #485442;
-      border-radius: 9px;
-      background: rgba(16, 20, 18, .8);
-      text-align: center;
-    }
-
-    .pipeline-step strong { color: var(--accent); font-size: 11px; letter-spacing: .08em; }
-    .pipeline-step span { color: var(--muted); font-size: 10px; }
-    .pipeline-arrow { color: var(--accent); font-size: 18px; }
-
-    .contact {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 30px;
-      border: 1px solid #46583a;
-      border-radius: 14px;
-      background: linear-gradient(110deg, var(--accent-dark), var(--surface));
-    }
-
-    .contact h2 { margin-top: 0; font-size: 27px; }
-    .contact p { margin: 7px 0 0; color: var(--muted); font-size: 14px; }
     footer { display: flex; justify-content: space-between; gap: 18px; padding-block: 25px 32px; color: var(--muted); font-size: 12px; }
     footer a { text-decoration: none; }
     footer a:hover { color: var(--accent); }
 
     @media (max-width: 760px) {
-      .hero { gap: 30px; padding-block: 68px 74px; }
-      .visual { min-height: 260px; }
-      .about-grid { grid-template-columns: 1fr; gap: 23px; }
+      .hero { padding-block: 68px 74px; }
       .more-projects { grid-template-columns: 1fr; }
     }
 
@@ -309,16 +216,12 @@
       .topbar { min-height: 68px; }
       .nav { gap: 15px; }
       .nav a { font-size: 12px; }
-      .nav a:nth-child(4), .nav a:last-child { display: none; }
       .hero { padding-block: 58px; }
       .intro { font-size: 16px; }
       section { padding-block: 58px; }
       .section-heading { align-items: start; flex-direction: column; gap: 12px; }
       .projects { grid-template-columns: 1fr; }
       .project-body p { min-height: 0; }
-      .focus-list { grid-template-columns: 1fr; }
-      .pipeline-art { gap: 6px; padding: 16px; }
-      .contact { align-items: start; flex-direction: column; padding: 23px; }
       footer { flex-direction: column; gap: 7px; }
     }
 
@@ -337,7 +240,6 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
-      <a href="#contact">Connect</a>
       <a href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">GitHub ↗</a>
     </nav>
   </header>
@@ -351,33 +253,7 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
           <a class="button" id="latest-update" hidden>Latest update <span aria-hidden="true">↗</span></a>
-          <a class="button" href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="stack" aria-label="Technology and skill areas">
-          <span>Python</span><span>FastAPI</span><span>NumPy</span><span>scikit-learn</span><span>Machine Learning</span><span>Deep Learning</span><span>Neural Networks</span>
-        </div>
-      </div>
-      <div class="visual" role="img" aria-label="Abstract neural network illustration">
-        <svg viewBox="0 0 360 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="#82927f" stroke-opacity=".48" stroke-width="1.5">
-            <path d="M72 55L174 82M72 55L174 130M72 55L174 178M72 130L174 82M72 130L174 130M72 130L174 178M72 205L174 82M72 205L174 130M72 205L174 178"/>
-            <path d="M184 82L286 104M184 130L286 104M184 178L286 104M184 82L286 156M184 130L286 156M184 178L286 156"/>
-          </g>
-          <g fill="#172019" stroke="#C4F36A" stroke-width="2">
-            <circle cx="72" cy="55" r="13"/><circle cx="72" cy="130" r="13"/><circle cx="72" cy="205" r="13"/>
-            <circle cx="174" cy="82" r="15"/><circle cx="174" cy="130" r="15"/><circle cx="174" cy="178" r="15"/>
-            <circle cx="286" cy="104" r="16"/><circle cx="286" cy="156" r="16"/>
-          </g>
-          <g fill="#C4F36A">
-            <circle cx="72" cy="55" r="4"/><circle cx="72" cy="130" r="4"/><circle cx="72" cy="205" r="4"/>
-            <circle cx="174" cy="82" r="5"/><circle cx="174" cy="130" r="5"/><circle cx="174" cy="178" r="5"/>
-            <circle cx="286" cy="104" r="5"/><circle cx="286" cy="156" r="5"/>
-          </g>
-          <g fill="#A2ADA4" font-family="ui-monospace,monospace" font-size="10">
-            <text x="49" y="242">INPUT</text><text x="149" y="220">LAYERS</text><text x="265" y="190">OUTPUT</text>
-          </g>
-        </svg>
-        <span class="visual-label">LEARNING BY BUILDING / 01</span>
       </div>
     </div>
 
@@ -405,32 +281,10 @@
     </section>
 
     <section id="about">
-      <div class="wrap about-grid">
-        <div>
-          <div class="section-kicker">A little about me</div>
-          <h2>Curious about how models think.</h2>
-        </div>
-        <div>
-          <p class="about-copy">I’m Gagan, an AI developer based in Bengaluru. I’m interested in machine learning, deep learning, and neural networks—and in making their concepts tangible through experiments and interactive applications.</p>
-          <div class="focus-list focus-list-spaced">
-            <div class="focus-item">Machine learning</div>
-            <div class="focus-item">Deep learning</div>
-            <div class="focus-item">Neural networks</div>
-            <div class="focus-item">Model diagnostics</div>
-            <div class="focus-item">Interactive applications</div>
-            <div class="focus-item">Python data workflows</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap contact">
-        <div>
-          <h2>Let’s build something intelligent.</h2>
-          <p>Open to AI and machine-learning opportunities and conversations.</p>
-        </div>
-        <a class="button button-primary" href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">Connect on GitHub ↗</a>
+      <div class="wrap">
+        <div class="section-kicker">About</div>
+        <h2>Curious about how models think.</h2>
+        <p class="section-note">I’m Gagan, an AI developer in Bengaluru building interactive tools that make machine-learning ideas easier to explore.</p>
       </div>
     </section>
   </main>
