@@ -182,6 +182,7 @@ def build_projects(headers: dict[str, str]) -> dict:
                 "technologies": definition["technologies"],
                 "featured": definition["featured"],
                 "order": definition["order"],
+                "updatedAt": metadata.get("pushed_at") or "",
                 "defaultBranch": branch,
                 "imagePath": image_path,
                 "imageUrl": image_url,
@@ -200,7 +201,7 @@ def validate_projects(data: dict) -> None:
     seen = set()
     required = {
         "name", "fullName", "url", "homepage", "description", "category", "topics",
-        "technologies", "featured", "order", "defaultBranch", "imagePath", "imageUrl",
+        "technologies", "featured", "order", "updatedAt", "defaultBranch", "imagePath", "imageUrl",
         "previewAlt", "visual",
     }
     for project in data["projects"]:

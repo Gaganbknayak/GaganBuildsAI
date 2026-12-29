@@ -2,6 +2,7 @@
 
 const projectGrid = document.getElementById("project-grid");
 const moreProjects = document.getElementById("more-projects");
+const latestUpdate = document.getElementById("latest-update");
 
 function repositoryUrl(project) {
   if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(project.fullName || "")) {
@@ -180,6 +181,7 @@ function isProject(project) {
     typeof project.category === "string" &&
     typeof project.homepage === "string" &&
     typeof project.featured === "boolean" &&
+    typeof project.updatedAt === "string" &&
     Number.isInteger(project.order) &&
     Array.isArray(project.topics) &&
     project.topics.every((topic) => typeof topic === "string") &&
@@ -222,6 +224,21 @@ async function loadProjects() {
 
     projectGrid.replaceChildren(...featured.map(makeProjectCard));
     moreProjects.replaceChildren(...additional.map(makeMoreCard), ...moreProjects.querySelectorAll(".all-repositories"));
+    const latest = data.projects
+      .sort((left, right) => Date.parse(right.updatedAt) - Date.parse(left.updatedAt))[0];
+    if (latestUpdate && latest) {
+      const href = repositoryUrl(latest);
+      if (href) {
+        latestUpdate.href = href;
+        latestUpdate.target = "_blank";
+        latestUpdate.rel = "noreferrer";
+        latestUpdate.replaceChildren(
+          document.createTextNode(`Latest update: ${latest.name} `),
+          Object.assign(document.createElement("span"), { textContent: "↗", ariaHidden: "true" })
+        );
+        latestUpdate.hidden = false;
+      }
+    }
     projectGrid.setAttribute("aria-busy", "false");
   } catch (error) {
     console.error("Could not load portfolio projects:", error);
