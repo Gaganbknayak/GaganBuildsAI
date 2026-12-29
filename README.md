@@ -25,7 +25,7 @@ An interactive portfolio of practical AI/ML projects, built to make model behavi
 
 [![GenAIStudio dashboard](https://raw.githubusercontent.com/Gaganbknayak/GenAIStudio/main/docs/images/dashboard.png)](https://github.com/Gaganbknayak/GenAIStudio)
 
-Interactive educational studio for generative, discriminative, autoregressive, and synthetic image models.
+Interactive educational dashboard and lab comparing generative and discriminative models, with out-of-distribution probes, synthetic 2D data, autoregressive text sampling, digit synthesis, and feature-correlation demonstrations.
 
 [Explore GenAIStudio →](https://github.com/Gaganbknayak/GenAIStudio)
 
@@ -49,7 +49,7 @@ Interactive educational studio for generative, discriminative, autoregressive, a
 
 ## Latest project updates
 
-- **GenAIStudio:** added an interactive educational studio for generative, discriminative, autoregressive, and synthetic image models, with its dashboard preview and repository metadata in the portfolio.
+- **GenAIStudio:** showcases an interactive educational lab for comparing generative and discriminative models, with out-of-distribution probes, synthetic 2D data, autoregressive text sampling, digit synthesis, and feature-correlation demonstrations.
 - **VisionSeq AI:** added dashboard screenshots for the CNN radiograph interface and RNN, LSTM, and GRU forecasting interface.
 - **Data Pipeline:** added a notebook guide and documented the processing stages.
 - **Car Price Prediction:** added local setup steps and model compatibility notes.

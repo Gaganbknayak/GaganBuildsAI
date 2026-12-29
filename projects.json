@@ -6,7 +6,7 @@
       "fullName": "Gaganbknayak/GenAIStudio",
       "url": "https://github.com/Gaganbknayak/GenAIStudio",
       "homepage": "",
-      "description": "Interactive educational studio for generative, discriminative, autoregressive, and synthetic image models",
+      "description": "Interactive educational dashboard and lab comparing generative and discriminative models, with OOD probes, synthetic 2D data, autoregressive text sampling, digit synthesis, and feature-correlation demonstrations",
       "category": "Generative AI",
       "topics": [
         "education",
@@ -22,7 +22,9 @@
         "NumPy",
         "scikit-learn",
         "Matplotlib",
-        "JavaScript"
+        "JavaScript",
+        "HTML",
+        "CSS"
       ],
       "featured": true,
       "order": 1,
