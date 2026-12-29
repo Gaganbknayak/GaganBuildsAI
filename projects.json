@@ -6,10 +6,11 @@
       "fullName": "Gaganbknayak/GenAIStudio",
       "url": "https://github.com/Gaganbknayak/GenAIStudio",
       "homepage": "",
-      "description": "Interactive educational studio for generative, discriminative, autoregressive, and synthetic image models",
+      "description": "Interactive generative and discriminative AI learning dashboard",
       "category": "Generative AI",
       "topics": [
-        "education",
+        "discriminative-models",
+        "educational",
         "fastapi",
         "generative-ai",
         "machine-learning",

@@ -47,13 +47,6 @@ Interactive educational studio for generative, discriminative, autoregressive, a
 - [End-to-End Data Pipeline](https://github.com/Gaganbknayak/End-to-End-Data-Pipeline) — Notebook workflow for dimensions, full/incremental fact loads, and SQL enrichment.
 - [Car Price Prediction](https://github.com/Gaganbknayak/car_price_prediction_Using_ML) — Streamlit price-estimation demo using a bundled model.
 
-## Latest project updates
-
-- **GenAIStudio:** added an interactive educational studio for generative, discriminative, autoregressive, and synthetic image models, with its dashboard preview and repository metadata in the portfolio.
-- **VisionSeq AI:** added dashboard screenshots for the CNN radiograph interface and RNN, LSTM, and GRU forecasting interface.
-- **Data Pipeline:** added a notebook guide and documented the processing stages.
-- **Car Price Prediction:** added local setup steps and model compatibility notes.
-
 ## Run the portfolio locally
 
 ```bash

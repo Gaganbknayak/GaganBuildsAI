@@ -242,12 +242,6 @@
     .more-card strong { display: block; font-size: 14px; }
     .more-card span { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
 
-    .updates-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-    .update-card { padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
-    .update-card h3 { margin-top: 9px; font-size: 16px; }
-    .update-card p { margin: 8px 0 14px; color: var(--muted); font-size: 13px; }
-    .update-card a { color: var(--accent); font-size: 12px; font-weight: 750; text-decoration: none; }
-    .update-card a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
     .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 58px; }
     .about-copy { max-width: 650px; margin: 0; color: var(--muted); }
@@ -307,7 +301,6 @@
       .visual { min-height: 260px; }
       .about-grid { grid-template-columns: 1fr; gap: 23px; }
       .more-projects { grid-template-columns: 1fr; }
-      .updates-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 560px) {
@@ -342,7 +335,6 @@
     </a>
     <nav class="nav" aria-label="Main navigation">
       <a href="#projects">Projects</a>
-      <a href="#updates">Updates</a>
       <a href="#about">About</a>
       <a href="#contact">Connect</a>
       <a href="https://github.com/Gaganbknayak" target="_blank" rel="noreferrer">GitHub ↗</a>
@@ -406,44 +398,6 @@
             <strong>See all repositories ↗</strong>
             <span>Browse the complete GitHub portfolio.</span>
           </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="updates">
-      <div class="wrap">
-        <div class="section-heading">
-          <div>
-            <div class="section-kicker">Latest updates</div>
-            <h2>Recent project notes.</h2>
-          </div>
-          <p class="section-note">A quick look at recent repository additions and project updates.</p>
-        </div>
-        <div class="updates-grid">
-          <article class="update-card">
-            <div class="section-kicker">Generative AI · Model exploration</div>
-            <h3>GenAIStudio</h3>
-            <p>Added an educational studio for comparing generative and discriminative models, probing out-of-distribution behavior, generating synthetic samples, and exploring autoregressive text and image models.</p>
-            <a href="https://github.com/Gaganbknayak/GenAIStudio#readme" target="_blank" rel="noreferrer">Read project notes ↗</a>
-          </article>
-          <article class="update-card">
-            <div class="section-kicker">Computer vision · Sequence models</div>
-            <h3>VisionSeq AI</h3>
-            <p>Added an interactive FastAPI demo for synthetic chest-radiograph classification with CNN feature maps and RNN, LSTM, and GRU forecasting.</p>
-            <a href="https://github.com/Gaganbknayak/VisionSeq-AI#readme" target="_blank" rel="noreferrer">Read project notes ↗</a>
-          </article>
-          <article class="update-card">
-            <div class="section-kicker">Data engineering</div>
-            <h3>End-to-End Data Pipeline</h3>
-            <p>Added a notebook guide covering setup, dimension processing, full and incremental fact loads, and the enriched SQL view.</p>
-            <a href="https://github.com/Gaganbknayak/End-to-End-Data-Pipeline#readme" target="_blank" rel="noreferrer">Read project notes ↗</a>
-          </article>
-          <article class="update-card">
-            <div class="section-kicker">Applied machine learning</div>
-            <h3>Car Price Prediction</h3>
-            <p>Added local run instructions, a project-file overview, and a note about compatibility for the bundled serialized model.</p>
-            <a href="https://github.com/Gaganbknayak/car_price_prediction_Using_ML#readme" target="_blank" rel="noreferrer">Read project notes ↗</a>
-          </article>
         </div>
       </div>
     </section>
