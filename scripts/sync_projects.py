@@ -25,9 +25,23 @@ PROJECTS = [
         "repo": "GenAIStudio",
         "name": "GenAIStudio",
         "category": "Generative AI",
+        "description": (
+            "Interactive educational dashboard and lab comparing generative and "
+            "discriminative models, with OOD probes, synthetic 2D data, autoregressive "
+            "text sampling, digit synthesis, and feature-correlation demonstrations"
+        ),
         "featured": True,
         "order": 1,
-        "technologies": ["Python", "FastAPI", "NumPy", "scikit-learn", "Matplotlib", "JavaScript"],
+        "technologies": [
+            "Python",
+            "FastAPI",
+            "NumPy",
+            "scikit-learn",
+            "Matplotlib",
+            "JavaScript",
+            "HTML",
+            "CSS",
+        ],
         "previewAlt": "GenAIStudio interactive generative and discriminative model dashboard",
     },
     {
@@ -176,7 +190,11 @@ def build_projects(headers: dict[str, str]) -> dict:
                 "fullName": metadata["full_name"],
                 "url": metadata["html_url"],
                 "homepage": metadata.get("homepage") or "",
-                "description": metadata.get("description") or "",
+                "description": (
+                    definition.get("description")
+                    or metadata.get("description")
+                    or ""
+                ),
                 "category": definition["category"],
                 "topics": sorted(metadata.get("topics") or []),
                 "technologies": definition["technologies"],
