@@ -6,16 +6,15 @@
       "fullName": "Gaganbknayak/GenAIStudio",
       "url": "https://github.com/Gaganbknayak/GenAIStudio",
       "homepage": "",
-      "description": "Interactive generative and discriminative AI learning dashboard",
+      "description": "Interactive Generative AI platform using Python and FastAPI to explore generative vs. discriminative models, synthetic data generation, autoregressive text generation, and image synthesis.",
       "category": "Generative AI",
       "topics": [
+        "autoregressive-models",
         "discriminative-models",
-        "educational",
-        "fastapi",
-        "generative-ai",
-        "machine-learning",
-        "python",
-        "scikit-learn"
+        "gaussian-bayesian-networks",
+        "generativemodel",
+        "python3",
+        "synthetic-data-generation"
       ],
       "technologies": [
         "Python",
